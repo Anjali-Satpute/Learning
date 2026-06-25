@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY FIRST WEBPAGE</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #F5F5DC;
+            margin: 20px;
+            padding: 20px;
+        }
+        h1 {
+            color:darkmagenta
+        }
+        .container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        button {
+            background-color: lavenderblush;
+            color: rgb(15, 1, 1);
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover{
+            background-color: lavender;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Greetings fellow readers! ;] </h1>
+
+        <p>This is a simple HTML page for beginners. It demonstrates basic HTML elements and structure.</p>
+
+        <h2>About me</h2>
+        <p>I'm learning to code and build websites andd webpages. Currently i am learning HTML followed by css and further adding up to my skills to become a frontend engineer.</p>
+
+        <h2>MY Skills</h2>
+        <u1>
+            <li>HTML- Structure of web pages.</li>
+            <li>CSS- Styling and design</li>
+            <li>JavaSript- Making pages interactive.</li>
+        </u1> 
+
+        <h2>My Interests</h2>
+        <o1>
+            <li>Web Development</li>
+            <li>Problem Solving</li>
+            <li>Creative Designs</li>
+            <li>Applying my knowledge and creativity to make aesthetically pleasing websites and webpages.</li>
+        </o1>
+
+        <h2>Contact Me</h2>
+        <p>EmailL: <a href="mailto:kaunanjali@gmail.com"></a></p>
+        <p>Website: <a href="https://anj27.com"></a></p>
+
+        <h2>Click the button</h2>
+        <button onclick="showMessage()">Click Me!</button>
+        <p id="message"></p>
+    </div>
+
+    <script>
+        function showMessage() {
+            document.getElementById("message").textContent= "Good Job!"
+        }
+    </script>
+</body>
+</html>
